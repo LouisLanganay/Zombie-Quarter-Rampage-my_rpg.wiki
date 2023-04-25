@@ -1,0 +1,3 @@
+[Notion](https://louislanganay.notion.site/ee61046211914de4aaeded0f3a9d0802?v=ff76086772624e21bb76efda1f61261e) | [Commit Norm](https://louislanganay.notion.site/Commit-Norm-0ff087d6a3b949769100ef085dd92c09) | [Subject](https://intra.epitech.eu/module/2022/B-MUL-200/REN-2-1/acti-591867/project/file/B-MUL-200_my_rpg.pdf)
+
+_Wiki by [@L.Langanay](https://github.com/LouisLanganay) & [@G.Blaizot](https://github.com/Gaulaume) & [@ValentinPeron](https://github.com/ValentinPeron)_
